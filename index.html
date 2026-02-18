@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Toolbox Hub</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <h1>Toolbox Hub</h1>
+    <p>Small, useful tools in one place.</p>
+  </header>
+
+  <main class="container">
+    <section class="tool-card" aria-labelledby="converter-title">
+      <h2 id="converter-title">Unit Converter</h2>
+      <div class="row">
+        <input id="convert-value" type="number" value="1" min="0" step="any" />
+        <select id="convert-from">
+          <option value="km">Kilometers</option>
+          <option value="mi">Miles</option>
+          <option value="kg">Kilograms</option>
+          <option value="lb">Pounds</option>
+        </select>
+        <span>to</span>
+        <select id="convert-to">
+          <option value="mi">Miles</option>
+          <option value="km">Kilometers</option>
+          <option value="lb">Pounds</option>
+          <option value="kg">Kilograms</option>
+        </select>
+      </div>
+      <p id="convert-result" class="result" aria-live="polite"></p>
+    </section>
+
+    <section class="tool-card" aria-labelledby="password-title">
+      <h2 id="password-title">Password Generator</h2>
+      <div class="row">
+        <label for="password-length">Length</label>
+        <input id="password-length" type="number" min="6" max="64" value="16" />
+        <button id="generate-password" type="button">Generate</button>
+      </div>
+      <code id="password-result" class="result"></code>
+    </section>
+
+    <section class="tool-card" aria-labelledby="text-title">
+      <h2 id="text-title">Text Analyzer</h2>
+      <textarea id="text-input" rows="6" placeholder="Paste your text here..."></textarea>
+      <div class="stats">
+        <p>Words: <strong id="word-count">0</strong></p>
+        <p>Characters: <strong id="char-count">0</strong></p>
+        <p>Reading time: <strong id="reading-time">0 min</strong></p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Built as a lightweight tools website.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
